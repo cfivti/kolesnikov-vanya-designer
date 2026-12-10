@@ -252,8 +252,18 @@ body:has(.case-sheet-shell[open]){overflow:hidden}
 @media(min-width:550px){.portfolio{padding-top:max(48px,var(--safe-area-top));gap:14px}.project-brand{font-size:19px;top:21px;left:20px;right:20px}.project-brand time{font-size:17px;padding:6px 11px}.project-caption{left:16px;right:16px;bottom:18px}.project-caption h2{font-size:28px;max-width:370px}.read-project{height:62px;font-size:18px}.cover-phone{top:63px;height:570px;font-size:14px}.phone-screen{padding-top:15px}.phone-status{padding-inline:30px;height:34px;font-size:15px}.phone-island{width:104px;height:29px}.phone-navigation{padding:14px}.phone-navigation strong{font-size:15px}.phone-navigation small{font-size:12px}.flight-summary{font-size:13px;padding:20px 16px 12px}.airline-row{font-size:14px}.airline-row>div>small,.phone-more{font-size:11px}.flight-block{padding:15px}.flight-route{padding-top:32px}.flight-route>div{font-size:14px;padding-bottom:32px;gap:24px}.flight-route small{font-size:12px}.flight-route>div:first-child i:after{height:61px}.transfer-note{font-size:12px}.ai-cover-content,.filter-cover-content{padding:26px}.ai-cover-content h3,.filter-cover-content h3{font-size:30px}}
 @media(max-width:370px){.portfolio{padding-inline:max(10px,var(--safe-area-left)) max(10px,var(--safe-area-right))}.project-brand{font-size:14px;gap:6px;left:12px;right:12px}.project-brand time{font-size:13px;padding:5px 8px}.travel-mark{width:21px;height:21px}.project-caption h2{font-size:20px;margin-bottom:16px}.read-project{height:50px}.cover-phone{top:48px;left:8%;width:86%;padding:6px}.phone-status{padding-inline:17px;font-size:11px}.phone-island{width:75px;height:22px}.phone-status svg{width:10px}.phone-navigation strong{font-size:10px}.phone-more{padding:6px 8px}.phone-navigation{padding-inline:7px}.flight-summary{font-size:9px}}
 @media(min-width:1000px){
- .portfolio{max-width:none;min-height:100dvh;display:grid;grid-template-columns:minmax(280px,29.2vw) minmax(0,1fr);align-items:start;gap:12px;padding:max(8px,var(--safe-area-top)) max(12px,var(--safe-area-right)) max(8px,var(--safe-area-bottom)) max(8px,var(--safe-area-left))}
- .profile{min-width:0;width:min(100%,391px);margin-inline:auto}
+ .portfolio {
+   max-width: none;
+   min-height: 100dvh;
+   display: grid;
+   grid-template-columns: minmax(0, 391px) minmax(0, 500px);
+   align-items: start;
+   gap: clamp(28px, 3vw, 64px);
+   padding-block: max(clamp(48px, 4vw, 84px), var(--safe-area-top)) max(32px, var(--safe-area-bottom));
+   padding-inline-start: max(24px, calc((100% - 1024px) * .38), var(--safe-area-left));
+   padding-inline-end: max(24px, var(--safe-area-right));
+ }
+ .profile{min-width:0}
  .project-feed{gap:24px}
  .feed-card{aspect-ratio:auto;height:clamp(520px,42vw,660px);flex:none}
  .feed-card .project-brand{top:28px;left:32px;right:32px;font-size:clamp(16px,1.35vw,20px);gap:10px;letter-spacing:-.4px}
