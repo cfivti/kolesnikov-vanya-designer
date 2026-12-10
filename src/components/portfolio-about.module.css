@@ -162,11 +162,14 @@
 
 @media (max-width: 549px) {
   .content {
+    padding-top: 36px;
     font-size: 15px;
     line-height: 16px;
   }
 
   .portrait {
+    width: min(236px, 100%);
+    height: clamp(182px, 49.5vw, 226px);
     margin-bottom: 60px;
   }
 
