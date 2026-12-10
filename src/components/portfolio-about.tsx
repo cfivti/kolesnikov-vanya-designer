@@ -69,7 +69,7 @@ export default function PortfolioAbout({ headingId, portrait }: PortfolioAboutPr
       <div className={styles.portrait}>{portrait}</div>
 
       <div className={styles.intro}>
-        <h1 className={styles.title} id={headingId}>Колесников Ваня</h1>
+        <h1 className={styles.title} id={headingId}>Ваня</h1>
         <p className={styles.subtitle}>Разработчик, продуктовый<br /> и графический дизайнер</p>
         <div className={styles.divider} aria-hidden="true"><div /></div>
         <p>Нравится создавать сервисы,<br /> находить проблемы и решать их.</p>
