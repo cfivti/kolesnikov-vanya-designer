@@ -258,9 +258,9 @@ body:has(.case-sheet-shell[open]){overflow:hidden}
    display: grid;
    grid-template-columns: minmax(0, 391px) minmax(0, 500px);
    align-items: start;
-   gap: clamp(28px, 3vw, 64px);
-   padding-block: max(clamp(48px, 4vw, 84px), var(--safe-area-top)) max(32px, var(--safe-area-bottom));
-   padding-inline-start: max(24px, calc((100% - 1024px) * .38), var(--safe-area-left));
+   gap: clamp(28px, 2.7vw, 56px);
+   padding-block: max(clamp(48px, 4.1vw, 84px), var(--safe-area-top)) max(32px, var(--safe-area-bottom));
+   padding-inline-start: max(24px, calc((100% - 1000px) * .38), var(--safe-area-left));
    padding-inline-end: max(24px, var(--safe-area-right));
  }
  .profile{min-width:0}
