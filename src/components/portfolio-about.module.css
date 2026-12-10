@@ -161,9 +161,18 @@
 }
 
 @media (max-width: 549px) {
-  .intro > :not(.title),
-  .contacts {
-    display: none;
+  .content {
+    font-size: 12px;
+    line-height: 16px;
+  }
+
+  .portrait {
+    margin-bottom: 60px;
+  }
+
+  .title {
+    font-size: 24px;
+    line-height: 28px;
   }
 }
 
