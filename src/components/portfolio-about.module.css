@@ -1,5 +1,5 @@
 .content {
-  padding: 29px 26px;
+  padding: 0 26px 29px;
   color: #000;
   text-align: left;
   font: 400 18px/21px Helvetica, 'Helvetica Neue', Arial, sans-serif;
@@ -10,6 +10,7 @@
   width: min(240px, 100%);
   height: 307px;
   margin-inline: auto;
+  margin-bottom: 32px;
 }
 
 .intro {
@@ -129,7 +130,6 @@
   .portrait {
     width: min(220px, 100%);
     height: clamp(170px, 46vw, 210px);
-    margin-bottom: 12px;
   }
 
   .title {
@@ -157,6 +157,13 @@
 
   .copyContact {
     width: 44px;
+  }
+}
+
+@media (max-width: 549px) {
+  .intro > :not(.title),
+  .contacts {
+    display: none;
   }
 }
 
