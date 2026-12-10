@@ -1,0 +1,167 @@
+.content {
+  padding: 29px 26px;
+  color: #000;
+  text-align: left;
+  font: 400 18px/21px Helvetica, 'Helvetica Neue', Arial, sans-serif;
+}
+
+.portrait {
+  position: relative;
+  width: min(240px, 100%);
+  height: 307px;
+  margin-inline: auto;
+}
+
+.intro {
+  display: grid;
+  gap: 12px;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 37px;
+}
+
+.subtitle {
+  color: #696969;
+}
+
+.divider {
+  padding: 8px 2px;
+}
+
+.divider > div {
+  height: 1px;
+  background: #e1e1e1;
+}
+
+.contacts {
+  display: grid;
+  gap: 12px;
+  margin-top: 60px;
+}
+
+.contactList {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.contactRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 39.2px;
+}
+
+.contactLink {
+  display: inline-flex;
+  align-items: center;
+  min-height: 39.2px;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+
+.contactLink:hover,
+.contactLink:focus-visible {
+  text-decoration-line: underline;
+}
+
+.copyContact {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  min-height: 39.2px;
+  padding: 0;
+  background: transparent;
+}
+
+.copyContact img {
+  display: block;
+}
+
+.copyContact[data-copy-feedback]::after {
+  content: attr(data-copy-feedback);
+  position: absolute;
+  inset-inline-end: 100%;
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: #242424;
+  color: #fff;
+  white-space: nowrap;
+  font-size: 13px;
+  line-height: 18px;
+  pointer-events: none;
+}
+
+.status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+@media (min-width: 1000px) and (hover: hover) and (pointer: fine) {
+  .copyContact {
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .contactRow:is(:hover, :focus-within) .copyContact,
+  .copyContact[data-copy-feedback] {
+    opacity: 1;
+    pointer-events: auto;
+  }
+}
+
+@media (max-width: 999px) {
+  .content {
+    padding: 20px 24px;
+    font-size: 16px;
+    line-height: 20px;
+  }
+
+  .portrait {
+    width: min(220px, 100%);
+    height: clamp(170px, 46vw, 210px);
+    margin-bottom: 12px;
+  }
+
+  .title {
+    font-size: 28px;
+    line-height: 32px;
+  }
+
+  .intro {
+    gap: 8px;
+  }
+
+  .contacts {
+    gap: 6px;
+    margin-top: 24px;
+  }
+
+  .contactList {
+    gap: 2px;
+  }
+
+  .contactLink,
+  .copyContact {
+    min-height: 44px;
+  }
+
+  .copyContact {
+    width: 44px;
+  }
+}
+
+@media (max-width: 360px) {
+  .content {
+    padding-inline: 20px;
+  }
+}
